@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tribute Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Digital Tribute Portal</h1>
+        
+        <div class="form-group">
+            <h3>Honoree Details</h3>
+            <input type="text" id="honoreeName" placeholder="Name of the person being honoured">
+            <input type="text" id="lifeDates" placeholder="e.g., 1950 - 2024 (Optional)">
+
+            <h3>Tribute Settings</h3>
+            <select id="category">
+                <option value="Family">Family Member</option>
+                <option value="Mentor">Teacher & Mentor</option>
+                <option value="Historical">Historical Figure</option>
+                <option value="Friend">Dear Friend</option>
+                <option value="Colleague">Colleague & Peer</option>
+                <option value="Leader">Community Leader</option>
+                <option value="Veteran">Military Hero</option>
+                <option value="Artist">Artist & Creator</option>
+                <option value="Scientist">Scientist & Innovator</option>
+                <option value="Healthcare">Healthcare Worker</option>
+                <option value="Philanthropist">Philanthropist</option>
+                <option value="Athlete">Sporting Legend</option>
+            </select>
+
+            <input type="text" id="yourName" placeholder="Your Name / Credential">
+            <textarea id="message" rows="3" placeholder="Write your heartfelt message..."></textarea>
+            
+            <button id="payTributeBtn">Create Tribute</button>
+        </div>
+    </div>
+
+    <!-- The Pop-up Modal -->
+    <div id="tributeModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="tributeCard" class="tribute-card">
+                <div class="theme-image" id="themeImg"></div>
+                <h4 id="displayCategory"></h4>
+                <h2 id="displayHonoree"></h2>
+                <p id="displayDates"></p>
+                <hr>
+                <p id="displayMessage"></p>
+                <p class="signature">- <span id="displayAuthor"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
